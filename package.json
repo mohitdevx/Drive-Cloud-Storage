@@ -1,0 +1,15 @@
+{
+  "name": "drive-cloud-storage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:agent": "pnpm --filter drive-cloud-sync-agent dev",
+    "build": "pnpm --filter web build && pnpm --filter drive-cloud-sync-agent build",
+    "lint": "pnpm --filter web lint",
+    "db:up": "docker compose up -d",
+    "db:push": "pnpm --filter web exec drizzle-kit push --force",
+    "restore": "pnpm --filter drive-cloud-sync-agent restore",
+    "decrypt": "pnpm --filter drive-cloud-sync-agent decrypt"
+  }
+}

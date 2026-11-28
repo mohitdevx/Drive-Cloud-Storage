@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --surface-canvas: #f5f5f7;
+  --surface-card: #ffffff;
+  --surface-subtle: #efeff2;
+  --surface-hover: #f0f0f5;
+  --surface-glass: rgba(255, 255, 255, 0.78);
+
+  --ink-primary: #1d1d1f;
+  --ink-secondary: #424245;
+  --ink-tertiary: #6e6e73;
+
+  --hairline: rgba(0, 0, 0, 0.09);
+
+  --accent-primary: #0071e3;
+  --accent-hover: #0077ed;
+  --accent-soft: rgba(0, 113, 227, 0.12);
+
+  --status-success: #248a3d;
+  --status-danger: #d70015;
+  --status-warning: #b25000;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-canvas: #0b0b0d;
+    --surface-card: #161618;
+    --surface-subtle: #1f1f23;
+    --surface-hover: #26262b;
+    --surface-glass: rgba(22, 22, 24, 0.78);
+
+    --ink-primary: #f5f5f7;
+    --ink-secondary: #d2d2d7;
+    --ink-tertiary: #86868b;
+
+    --hairline: rgba(255, 255, 255, 0.11);
+
+    --accent-primary: #0a84ff;
+    --accent-hover: #409cff;
+    --accent-soft: rgba(10, 132, 255, 0.16);
+
+    --status-success: #30d158;
+    --status-danger: #ff453a;
+    --status-warning: #ff9f0a;
+  }
+}
+
+@theme inline {
+  --color-surface-canvas: var(--surface-canvas);
+  --color-surface-card: var(--surface-card);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-hover: var(--surface-hover);
+  --color-surface-glass: var(--surface-glass);
+
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-tertiary: var(--ink-tertiary);
+
+  --color-hairline: var(--hairline);
+
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-status-success: var(--status-success);
+  --color-status-danger: var(--status-danger);
+  --color-status-warning: var(--status-warning);
+
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background: var(--surface-canvas);
+  color: var(--ink-primary);
+}

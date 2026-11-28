@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+web/data/
+agent/.sync-state.json
+native-crypto/target/
